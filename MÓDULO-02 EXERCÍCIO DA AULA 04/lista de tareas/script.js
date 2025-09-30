@@ -14,9 +14,8 @@ function adicionarTarefa(texto) {
 let li = document.createElement("li"); 
 li.textContent = texto; 
 let btnRemover = document.createElement("button"); 
-btnRemover.textContent = "
- ❌
- "; 
+btnRemover.textContent = "❌"; 
+
 btnRemover.classList.add("btn-remover"); 
 li.appendChild(btnRemover); 
 lista.appendChild(li); 
@@ -26,4 +25,5 @@ if (event.target.classList.contains("btn-remover")) {
 let li = event.target.closest("li"); 
 li.remove(); 
 } 
+
 });
